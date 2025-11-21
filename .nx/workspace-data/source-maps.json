@@ -1,0 +1,526 @@
+{
+  "apps": {
+    "root": [
+      "apps/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.start": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.start.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.start.continuous": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.serve": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.serve.continuous": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.serve.options": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.serve.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.serve.options.args": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.serve.options.command": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-ios": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-ios.continuous": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-ios.options": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-ios.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-ios.options.cwd": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-ios.options.command": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-android": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-android.continuous": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-android.options": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-android.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-android.options.cwd": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.run-android.options.command": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.options": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.cache": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.dependsOn": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.inputs": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.outputs": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.options.cwd": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.options.args": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.export.options.command": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.install": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.install.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.prebuild": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.prebuild.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.build": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.build.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.submit": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.submit.options": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.submit.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.submit.options.cwd": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.submit.options.command": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.build-deps": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.watch-deps": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "apps/app.json",
+      "@nx/expo/plugin"
+    ],
+    "targets.lint": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "apps/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.test": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.cache": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.inputs": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.outputs": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.executor": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.cwd": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.env": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.command": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.command": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "apps/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "name": [
+      "apps/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.eas-build-post-install": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.eas-build-post-install.executor": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.eas-build-post-install.options": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.eas-build-post-install.metadata": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.eas-build-post-install.options.script": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.eas-build-post-install.metadata.scriptContent": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.eas-build-post-install.metadata.runCommand": [
+      "apps/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/project.json",
+      "nx/core/project-json"
+    ],
+    "// targets": [
+      "apps/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  ".": {
+    "root": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options.script": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.scriptContent": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.runCommand": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "package.json",
+      "nx/core/package-json"
+    ]
+  }
+}

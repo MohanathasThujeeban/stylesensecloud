@@ -1,0 +1,315 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.6.5",
+  "pathMappings": {},
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/expo/plugin",
+      "options": {
+        "startTargetName": "start",
+        "buildTargetName": "build",
+        "prebuildTargetName": "prebuild",
+        "serveTargetName": "serve",
+        "installTargetName": "install",
+        "exportTargetName": "export",
+        "submitTargetName": "submit",
+        "runIosTargetName": "run-ios",
+        "runAndroidTargetName": "run-android",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    },
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [],
+    "projectFileMap": {
+      "stylesensecloud": [
+        {
+          "file": ".nx/workspace-data/eslint-2654242865465226088.hash",
+          "hash": "4253956097669143851"
+        },
+        {
+          "file": ".nx/workspace-data/expo-15269822403136162141.hash",
+          "hash": "12979123606474839085"
+        },
+        {
+          "file": ".nx/workspace-data/file-map.json",
+          "hash": "5049653464536136902"
+        },
+        {
+          "file": ".nx/workspace-data/jest-7930610538513362720.hash",
+          "hash": "10130565562297905174"
+        },
+        {
+          "file": ".nx/workspace-data/project-graph.json",
+          "hash": "12072565191523989715"
+        },
+        {
+          "file": ".nx/workspace-data/source-maps.json",
+          "hash": "199778914538538548"
+        },
+        {
+          "file": ".prettierignore",
+          "hash": "14688272390704683536"
+        },
+        {
+          "file": ".prettierrc",
+          "hash": "16267754514737964994"
+        },
+        {
+          "file": "babel.config.json",
+          "hash": "5546405625092116747"
+        },
+        {
+          "file": "eslint.config.mjs",
+          "hash": "10770449096712831357",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "jest.config.ts",
+          "hash": "6870352021923392442",
+          "deps": [
+            "npm:jest",
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "jest.preset.js",
+          "hash": "9430166341120122740",
+          "deps": [
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "nx.json",
+          "hash": "2241529628416433881"
+        },
+        {
+          "file": "package-lock.json",
+          "hash": "6005227689670773153"
+        },
+        {
+          "file": "package.json",
+          "hash": "736582732397127371",
+          "deps": [
+            "npm:@eslint/js",
+            "npm:@expo/cli",
+            "npm:@nx/eslint",
+            "npm:@nx/eslint-plugin",
+            "npm:@nx/expo",
+            "npm:@nx/jest",
+            "npm:@nx/js",
+            "npm:@nx/react-native",
+            "npm:@swc-node/register",
+            "npm:@swc/core",
+            "npm:@swc/helpers",
+            "npm:@testing-library/react-native",
+            "npm:@types/jest",
+            "npm:@types/node",
+            "npm:@types/react",
+            "npm:babel-jest",
+            "npm:babel-preset-expo",
+            "npm:eslint",
+            "npm:eslint-config-prettier",
+            "npm:eslint-plugin-import",
+            "npm:eslint-plugin-jsx-a11y",
+            "npm:eslint-plugin-react",
+            "npm:eslint-plugin-react-hooks",
+            "npm:jest",
+            "npm:jest-environment-jsdom",
+            "npm:jest-expo",
+            "npm:jest-util",
+            "npm:metro-config",
+            "npm:metro-resolver",
+            "npm:nx",
+            "npm:prettier",
+            "npm:ts-jest",
+            "npm:ts-node",
+            "npm:tslib",
+            "npm:typescript",
+            "npm:typescript-eslint",
+            "npm:@expo/metro-config",
+            "npm:@expo/metro-runtime",
+            "npm:expo",
+            "npm:expo-splash-screen",
+            "npm:expo-status-bar",
+            "npm:expo-system-ui",
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-native",
+            "npm:react-native-svg",
+            "npm:react-native-svg-transformer",
+            "npm:react-native-web"
+          ]
+        },
+        {
+          "file": "tools/scripts/eas-build-post-install.mjs",
+          "hash": "18390423807559123090"
+        },
+        {
+          "file": "tsconfig.base.json",
+          "hash": "16936441711144470533"
+        }
+      ],
+      "apps": [
+        {
+          "file": "apps/.babelrc.js",
+          "hash": "231774045518377938"
+        },
+        {
+          "file": "apps/.expo/README.md",
+          "hash": "3221542717158311548"
+        },
+        {
+          "file": "apps/.expo/devices.json",
+          "hash": "9079673538751451102"
+        },
+        {
+          "file": "apps/.expo/web/cache/production/images/favicon/favicon-24272cdaeff82cc5facdaccd982a6f05b60c4504704bbf94c19a6388659880bb-contain-transparent/favicon-48.png",
+          "hash": "16584170937124525138"
+        },
+        {
+          "file": "apps/app.json",
+          "hash": "12358374457224011597"
+        },
+        {
+          "file": "apps/assets/fonts/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/assets/images/adaptive-icon.png",
+          "hash": "16102135492459408350"
+        },
+        {
+          "file": "apps/assets/images/favicon.png",
+          "hash": "10556792184362654649"
+        },
+        {
+          "file": "apps/assets/images/icon.png",
+          "hash": "14252482080276080187"
+        },
+        {
+          "file": "apps/assets/images/splash-icon.png",
+          "hash": "16102135492459408350"
+        },
+        {
+          "file": "apps/eas.json",
+          "hash": "6330161018993400891"
+        },
+        {
+          "file": "apps/eslint.config.mjs",
+          "hash": "1643518894504552497",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "apps/index.js",
+          "hash": "1184010334168630581",
+          "deps": [
+            "npm:expo"
+          ]
+        },
+        {
+          "file": "apps/jest.config.ts",
+          "hash": "17441338691308954204",
+          "deps": [
+            [
+              "npm:jest-expo",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "apps/jest.resolver.js",
+          "hash": "2046333748914608347",
+          "deps": [
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "apps/metro.config.js",
+          "hash": "9269541006472509329",
+          "deps": [
+            "npm:@nx/expo",
+            "npm:@expo/metro-config",
+            "npm:metro-config",
+            "npm:react-native-svg-transformer"
+          ]
+        },
+        {
+          "file": "apps/package.json",
+          "hash": "10261899409574147478",
+          "deps": [
+            "npm:@expo/metro-config",
+            "npm:@testing-library/react-native",
+            "npm:expo",
+            "npm:expo-splash-screen",
+            "npm:expo-status-bar",
+            "npm:expo-system-ui",
+            "npm:jest-expo",
+            "npm:metro-config",
+            "npm:metro-resolver",
+            "npm:react",
+            "npm:react-native",
+            "npm:react-native-svg",
+            "npm:react-native-svg-transformer",
+            "npm:react-native-web"
+          ]
+        },
+        {
+          "file": "apps/project.json",
+          "hash": "15309025376809808802"
+        },
+        {
+          "file": "apps/src/app/App.spec.tsx",
+          "hash": "4230139627563221101",
+          "deps": [
+            "npm:react",
+            "npm:@testing-library/react-native"
+          ]
+        },
+        {
+          "file": "apps/src/app/App.tsx",
+          "hash": "10759826470851242885",
+          "deps": [
+            "npm:react",
+            "npm:react-native",
+            "npm:react-native-svg"
+          ]
+        },
+        {
+          "file": "apps/src/test-setup.ts",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/tsconfig.app.json",
+          "hash": "12090246767847808665"
+        },
+        {
+          "file": "apps/tsconfig.json",
+          "hash": "9343647008721687335"
+        },
+        {
+          "file": "apps/tsconfig.spec.json",
+          "hash": "560772014854562060"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "1853162700084845543"
+}

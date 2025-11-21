@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.nx/cache/
+
+# Environment variables
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Logs
+logs/
+*.log
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Nx
+.nx/cache
+
+# React Native
+.expo/
+.expo-shared/
+config.bat
